@@ -1,0 +1,75 @@
+site_name: Despliegue de software
+repo_url: https://github.com/Rafa-Mt/deployment_docs
+repo_name: Rafa-Mt/deployment_docs
+
+theme:
+  language: es
+  icon:
+    logo: fontawesome/solid/file-invoice
+    repo: fontawesome/brands/github
+  name: material
+  palette:
+  - scheme: slate
+    toggle:
+      icon: material/brightness-7 
+      name: Switch to dark mode
+    primary: deep purple
+
+  - scheme: default
+    toggle:
+      icon: material/brightness-4
+      name: Switch to light mode
+  font:
+    text: Noto Sans
+    code: Fira Mono
+
+  features:
+    - content.tabs.link
+    - navigation.footer
+    - navigation.top
+    # - navigation.indexes
+    - search.suggest
+    - search.highlight
+    # - navigation.sections
+      
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+            - name: mermaid
+              class: mermaid
+              format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+
+plugins:
+  - search
+#   - glightbox:
+#       touchNavigation: true
+#       loop: false
+#       effect: zoom
+#       slide_effect: slide
+#       width: auto
+#       height: auto
+#       zoomable: true
+#       draggable: true
+#       auto_caption: false
+#       caption_position: bottom
+#       background: white
+#       shadow: true
+#       manual: false
